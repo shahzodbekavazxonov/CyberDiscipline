@@ -73,7 +73,7 @@ def call_gemini_json(prompt: str, timeout: int = 90) -> dict | None:
     if not api_key:
         return None
 
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
     url = (
         f"https://generativelanguage.googleapis.com/v1beta/models/"
         f"{model}:generateContent?key={api_key}"
