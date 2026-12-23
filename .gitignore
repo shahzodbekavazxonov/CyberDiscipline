@@ -23,3 +23,8 @@ Thumbs.db
 *.pcapng
 *.log
 temp/
+
+# Node / Cloudflare Worker build artifacts
+node_modules/
+.cloudflare/
+.wrangler/
