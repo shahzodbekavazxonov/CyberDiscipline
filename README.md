@@ -13,16 +13,16 @@ Intizomni saqlash uchun **Telegram Nazoratchi Bot** (`tracker/discipline_bot.py`
 
 - **🏛 Joriy Bosqich:** **0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar**
 - **📅 Joriy Hafta:** 1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari
-- **🎯 Navbatdagi Dars:** **1-kun / 210**
-  - 📖 *Nazariya:* Kiberxavfsizlik nima? White Hat, Grey Hat va Black Hat xakerlar farqi. Axloqiy xakerlik (Ethical Hacking) qonun-qoidalari va nima uchun ruxsatsiz tekshirish mumkin emasligi.
-  - 💻 *Amaliyot:* Loyihadagi barcha kerakli dasturlar ro'yxati bilan tanishish (VS Code, Python, VirtualBox, Kali Linux, Wireshark, Nmap, Burp Suite) va shaxsiy o'quv qoidalarini yozish.
-  - 🧰 *Dasturlar:* `Brauzer, Matn muharriri`
-- **🔥 Uzluksiz Streak:** **0 kun** *(Rekord: 0 kun)* | **❄️ Muzlatish (Freeze):** **2 ta**
-- **📊 Umumiy Progress:** `░░░░░░░░░░░░░░░░░░` **0/210 kun (0.0%)**
+- **🎯 Navbatdagi Dars:** **2-kun / 210**
+  - 📖 *Nazariya:* Kompyuter ichki tuzilishi (CPU, RAM, SSD, OS). Sanoq sistemalari (1-qism): O'nlik (Decimal) va Ikkilik (Binary) sanoq sistemasi — kompyuter nega faqat 0 va 1 ni tushunadi?
+  - 💻 *Amaliyot:* Qog'oz va kompyuterda 0 dan 31 gacha bo'lgan sonlarni ikkilik (Binary) sanoq sistemasiga o'tkazish mashqlari.
+  - 🧰 *Dasturlar:* `Kalkulyator (Programmer rejimi)`
+- **🔥 Uzluksiz Streak:** **1 kun** *(Rekord: 1 kun)* | **❄️ Muzlatish (Freeze):** **2 ta**
+- **📊 Umumiy Progress:** `░░░░░░░░░░░░░░░░░░` **1/210 kun (0.5%)**
 
 | Holat | Bosqich | Kunlar | Bajarilishi |
 | :--- | :--- | :---: | :--- |
-| 🟢 **JORIY** | **0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar** | `1–15` | `░░░░░░░░░░` **0/15** (0%) |
+| 🟢 **JORIY** | **0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar** | `1–15` | `█░░░░░░░░░` **1/15** (7%) |
 | ⚪ Navbatda | **1-bosqich: Linux, Terminal va Tarmoq Poydevori** | `16–45` | `░░░░░░░░░░` **0/30** (0%) |
 | ⚪ Navbatda | **2-bosqich: Kiberxavfsizlik uchun Python Dasturlash** | `46–85` | `░░░░░░░░░░` **0/40** (0%) |
 | ⚪ Navbatda | **3-bosqich: Web Xavfsizligi (OWASP Top 10)** | `86–125` | `░░░░░░░░░░` **0/40** (0%) |

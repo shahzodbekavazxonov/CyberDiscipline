@@ -1,15 +1,24 @@
 {
   "student_name": "CyberStudent",
   "started_date": "2026-12-23",
-  "current_day": 1,
-  "streak": 0,
-  "longest_streak": 0,
-  "last_completed_date": "",
+  "current_day": 2,
+  "streak": 1,
+  "longest_streak": 1,
+  "last_completed_date": "2026-12-23",
   "streak_freezes": 2,
   "frozen_dates": [],
   "focus_sessions_completed": 0,
   "total_focus_minutes": 0,
-  "last_reminded_date": "",
+  "last_reminded_date": "2026-12-23",
   "last_checked_date": "",
-  "completed_days": []
+  "completed_days": [
+    {
+      "day": 1,
+      "date": "2026-12-23",
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar"
+    }
+  ],
+  "starter_hashes": {
+    "0-bosqich/1-amaliyot.md": "d8acf82022f64d268d9f1e7f7426845061f887aebe9194c14aaef23c738f225c"
+  }
 }
