@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberDiscipline — Boshqaruv Paneli</title>
+  <style>
+    :root {
+      --bg: #070b14; --card: #111827; --border: #1f2937;
+      --accent: #10b981; --cyan: #38bdf8; --text: #e5e7eb; --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg); color: var(--text); padding: 28px 16px;
+    }
+    .wrap { max-width: 1000px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; color: #fff; font-size: 28px; }
+    .sub { color: var(--muted); margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .stat {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 16px;
+    }
+    .stat .label { color: var(--muted); font-size: 13px; }
+    .stat .val { font-size: 26px; font-weight: 700; color: var(--accent); margin-top: 4px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px; margin-bottom: 18px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; color: var(--cyan); }
+    .stage-card {
+      padding: 12px 14px; border-radius: 10px; border: 1px solid var(--border);
+      margin-bottom: 10px; background: #0f172a;
+    }
+    .stage-card.active { border-color: var(--accent); }
+    .stage-top { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 8px; }
+    .bar-bg { height: 8px; background: #1e293b; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--cyan)); }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>🛡️ CyberDiscipline — 0 dan Pro Darajagacha</h1>
+    <div class="sub">O'quvchi: <strong>CyberStudent</strong> | Kunlik maqsad: 1.5–2 soat</div>
+
+    <div class="grid">
+      <div class="stat"><div class="label">Joriy Kun</div><div class="val">1 / 210</div></div>
+      <div class="stat"><div class="label">Umumiy Progress</div><div class="val">0.0%</div></div>
+      <div class="stat"><div class="label">🔥 Streak</div><div class="val">0 kun</div></div>
+      <div class="stat"><div class="label">❄️ Freeze</div><div class="val">2 ta</div></div>
+    </div>
+
+    <div class="card">
+      <h2>🎯 Bugungi Dars (1-kun)</h2>
+      <p><strong>Bosqich:</strong> 0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar<br/>
+      <strong>Hafta:</strong> 1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari</p>
+      <p><strong>📖 Nazariya:</strong> Kiberxavfsizlik nima? White Hat, Grey Hat va Black Hat xakerlar farqi. Axloqiy xakerlik (Ethical Hacking) qonun-qoidalari va nima uchun ruxsatsiz tekshirish mumkin emasligi.</p>
+      <p><strong>💻 Amaliyot:</strong> Loyihadagi barcha kerakli dasturlar ro&#x27;yxati bilan tanishish (VS Code, Python, VirtualBox, Kali Linux, Wireshark, Nmap, Burp Suite) va shaxsiy o&#x27;quv qoidalarini yozish.</p>
+      <p><strong>🧰 Kerakli dasturlar:</strong> Brauzer, Matn muharriri</p>
+    </div>
+
+    <div class="card">
+      <h2>📊 Bosqichlar Bo'yicha Holat</h2>
+      
+        <div class="stage-card active">
+          <div class="stage-top">
+            <strong>0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar</strong>
+            <span>0/15 kun (0%)</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div>
+        </div>
+        
+        <div class="stage-card ">
+          <div class="stage-top">
+            <strong>1-bosqich: Linux, Terminal va Tarmoq Poydevori</strong>
+            <span>0/30 kun (0%)</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div>
+        </div>
+        
+        <div class="stage-card ">
+          <div class="stage-top">
+            <strong>2-bosqich: Kiberxavfsizlik uchun Python Dasturlash</strong>
+            <span>0/40 kun (0%)</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div>
+        </div>
+        
+        <div class="stage-card ">
+          <div class="stage-top">
+            <strong>3-bosqich: Web Xavfsizligi (OWASP Top 10)</strong>
+            <span>0/40 kun (0%)</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div>
+        </div>
+        
+        <div class="stage-card ">
+          <div class="stage-top">
+            <strong>4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)</strong>
+            <span>0/40 kun (0%)</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div>
+        </div>
+        
+        <div class="stage-card ">
+          <div class="stage-top">
+            <strong>5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar</strong>
+            <span>0/45 kun (0%)</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div>
+        </div>
+        
+    </div>
+
+    <div class="card">
+      <h2>⚖️ Oltin Qoidalar</h2>
+      <ul><li>Axloqiy Qoida: Faqat ruxsat etilgan muhitda (o&#x27;z VM, TryHackMe, OverTheWire, PicoCTF, PortSwigger) mashq qiling!</li><li>Asosdan boshlang: Sanoq sistemalari, Linux va Tarmoqni chuqur tushunmasdan turib murakkab vositalarga shoshilmang.</li><li>Har kuni nazariya + amaliyot: O&#x27;qigan narsangizni albatta terminalda yoki Python&#x27;da sinab ko&#x27;ring.</li><li>Barqarorlik: Har kuni oz-ozdan, lekin uzluksiz shug&#x27;ullaning.</li></ul>
+    </div>
+  </div>
+</body>
+</html>

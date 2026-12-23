@@ -1,0 +1,15 @@
+{
+  "student_name": "CyberStudent",
+  "started_date": "2026-12-23",
+  "current_day": 1,
+  "streak": 0,
+  "longest_streak": 0,
+  "last_completed_date": "",
+  "streak_freezes": 2,
+  "frozen_dates": [],
+  "focus_sessions_completed": 0,
+  "total_focus_minutes": 0,
+  "last_reminded_date": "",
+  "last_checked_date": "",
+  "completed_days": []
+}

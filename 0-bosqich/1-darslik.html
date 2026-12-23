@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1-kun | CyberDiscipline</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --accent: #10b981;
+      --accent2: #38bdf8;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.15); color: var(--accent);
+      font-size: 13px; font-weight: 600; margin-bottom: 8px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 28px; color: #fff; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px; margin-bottom: 16px;
+    }
+    .card h3 { margin-top: 0; color: var(--accent2); }
+    .safety {
+      border-left: 4px solid var(--warn);
+      background: rgba(245, 158, 11, 0.08);
+    }
+    .analogy {
+      border-left: 4px solid var(--accent);
+      background: rgba(16, 185, 129, 0.08);
+    }
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .quiz-q { margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .opt-btn {
+      display: block; width: 100%; text-align: left; margin: 6px 0;
+      padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border);
+      background: #1e293b; color: var(--text); cursor: pointer; font-size: 14px;
+    }
+    .opt-btn:hover { border-color: var(--accent2); }
+    .opt-btn.correct { background: rgba(16, 185, 129, 0.25); border-color: var(--accent); }
+    .opt-btn.wrong { background: rgba(239, 68, 68, 0.25); border-color: #ef4444; }
+    .exp { font-size: 13px; color: var(--accent); margin-top: 6px; display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">🛡️ 1-kun / 210 — 0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar</span>
+    <h1>1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari</h1>
+    <div class="meta">🧰 Kerakli dasturlar: <strong>Brauzer, Matn muharriri</strong></div>
+
+    <div class="card safety">
+      <strong>⚠️ Axloqiy Qoida (Ethical Hacking):</strong> Barcha amaliyotlarni faqat o&#x27;z kompyuteringiz, VirtualBox/Kali VM yoki ruxsat etilgan o&#x27;quv platformalarida (TryHackMe, OverTheWire, PicoCTF) bajaring.
+    </div>
+
+    <div class="card analogy">
+      <h3>💡 Oddiy Hayotiy Analogiya</h3>
+      <p>1-kun mavzusini kundalik hayotga o&#x27;xshatsak: bu xuddi uyingiz eshigiga qulf qo&#x27;yish va kalitni faqat o&#x27;zingizda saqlashga o&#x27;xshaydi — avval tizim qanday ishlashini tushunsangiz, uni himoya qilish ham oson bo&#x27;ladi.</p>
+    </div>
+
+    
+        <div class="card">
+          <h3>📘 Asosiy Tushuncha (Nazariya)</h3>
+          <p>Kiberxavfsizlik nima? White Hat, Grey Hat va Black Hat xakerlar farqi. Axloqiy xakerlik (Ethical Hacking) qonun-qoidalari va nima uchun ruxsatsiz tekshirish mumkin emasligi.</p>
+        </div>
+        
+        <div class="card">
+          <h3>📘 Kerakli Dasturlar va Muhit</h3>
+          <p>Bugungi darsda ishlatiladigan vositalar: Brauzer, Matn muharriri.</p>
+        </div>
+        
+
+    <div class="card">
+      <h3>💻 Amaliyot Topshiriqlari</h3>
+      <ol><li>Loyihadagi barcha kerakli dasturlar ro&#x27;yxati bilan tanishish (VS Code, Python, VirtualBox, Kali Linux, Wireshark, Nmap, Burp Suite) va shaxsiy o&#x27;quv qoidalarini yozish.</li><li>Barcha qadamlarni o&#x27;z so&#x27;zingiz bilan qisqacha yozib boring (Portfolio uchun foydali!).</li><li>Amaliyot tugagach `topshirish.bat` ni ishga tushiring.</li></ol>
+    </div>
+
+    <div class="card">
+      <h3>🎬 Ixtiyoriy Videodarsliklar (Hohishga qarab)</h3>
+      <ul>
+        <li>
+          <a href="https://www.youtube.com/results?search_query=What+is+Cybersecurity+Ethical+Hacking+for+beginners" target="_blank" rel="noopener">YouTube&#x27;da videodarslik: What is Cybersecurity Ethical Hacking for beginners</a>
+          <span class="muted"> — Ixtiyoriy: ingliz yoki o&#x27;zbek tilidagi vizual tushuntirishlarni ko&#x27;rish uchun.</span>
+        </li>
+        
+        <li>
+          <a href="https://tryhackme.com/" target="_blank" rel="noopener">TryHackMe / PicoCTF Rasmiy Platformasi</a>
+          <span class="muted"> — Brauzerda xavfsiz amaliy lablar bajarish uchun.</span>
+        </li>
+        </ul>
+    </div>
+
+    <div class="card">
+      <h3>🧠 Mini-Test (Bilimingizni tekshiring)</h3>
+      <div id="quiz-box"></div>
+    </div>
+  </div>
+
+  <script>
+    const quizData = [{"question": "1-kun mavzusining asosiy maqsadi nima?", "options": ["Faqat ruxsat etilgan muhitda xavfsizlik asoslarini o'rganish", "Ruxsatsiz begona tizimlarga kirish", "Hech narsa sinab ko'rmaslik"], "answer_index": 0, "explanation": "Kiberxavfsizlikda axloqiy qoida (Ethical Hacking) birinchi o'rinda turadi."}];
+    const box = document.getElementById("quiz-box");
+    quizData.forEach((q, qi) => {
+      const wrap = document.createElement("div");
+      wrap.className = "quiz-q";
+      wrap.innerHTML = `<p><strong>${qi + 1}. ${q.question}</strong></p>`;
+      const exp = document.createElement("div");
+      exp.className = "exp";
+      exp.textContent = "Izoh: " + (q.explanation || "");
+      (q.options || []).forEach((opt, oi) => {
+        const btn = document.createElement("button");
+        btn.className = "opt-btn";
+        btn.textContent = opt;
+        btn.onclick = () => {
+          if (oi === q.answer_index) {
+            btn.classList.add("correct");
+          } else {
+            btn.classList.add("wrong");
+          }
+          exp.style.display = "block";
+        };
+        wrap.appendChild(btn);
+      });
+      wrap.appendChild(exp);
+      box.appendChild(wrap);
+    });
+  </script>
+</body>
+</html>

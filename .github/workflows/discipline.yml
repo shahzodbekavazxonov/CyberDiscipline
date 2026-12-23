@@ -1,0 +1,63 @@
+name: Daily CyberDiscipline Bot
+
+on:
+  schedule:
+    # 13:00 Toshkent vaqti -> 08:00 UTC
+    - cron: "0 8 * * *"
+    # 22:00 Toshkent vaqti -> 17:00 UTC
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Qaysi rejimni ishga tushirish?"
+        required: true
+        default: "remind"
+        type: choice
+        options:
+          - remind
+          - check
+          - quiz
+
+permissions:
+  contents: write
+
+jobs:
+  discipline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run CyberDiscipline Bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          SCHED="${{ github.event.schedule }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ inputs.mode }}"
+          elif [ "$SCHED" = "0 17 * * *" ]; then
+            MODE="check"
+          else
+            MODE="remind"
+          fi
+          echo "Running mode: $MODE"
+          python tracker/discipline_bot.py --$MODE --source github
+
+      - name: Save updated progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tracker/progress.json README.md dashboard.html
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(tracker): update daily cyber progress [skip ci]"
+            git push
+          fi

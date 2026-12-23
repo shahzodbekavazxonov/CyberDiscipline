@@ -1,0 +1,2114 @@
+{
+  "title": "CyberDiscipline — 0 dan Pro Darajagacha Kiberxavfsizlik (210 Kunlik Dastur)",
+  "total_days": 210,
+  "daily_hours": "1.5–2 soat",
+  "target_audience": "8-sinf o'quvchisi (0 dan Pro darajagacha)",
+  "golden_rules": [
+    "Axloqiy Qoida: Faqat ruxsat etilgan muhitda (o'z VM, TryHackMe, OverTheWire, PicoCTF, PortSwigger) mashq qiling!",
+    "Asosdan boshlang: Sanoq sistemalari, Linux va Tarmoqni chuqur tushunmasdan turib murakkab vositalarga shoshilmang.",
+    "Har kuni nazariya + amaliyot: O'qigan narsangizni albatta terminalda yoki Python'da sinab ko'ring.",
+    "Barqarorlik: Har kuni oz-ozdan, lekin uzluksiz shug'ullaning."
+  ],
+  "lessons": [
+    {
+      "start_day": 1,
+      "end_day": 1,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari",
+      "theory": "Kiberxavfsizlik nima? White Hat, Grey Hat va Black Hat xakerlar farqi. Axloqiy xakerlik (Ethical Hacking) qonun-qoidalari va nima uchun ruxsatsiz tekshirish mumkin emasligi.",
+      "practice": "Loyihadagi barcha kerakli dasturlar ro'yxati bilan tanishish (VS Code, Python, VirtualBox, Kali Linux, Wireshark, Nmap, Burp Suite) va shaxsiy o'quv qoidalarini yozish.",
+      "tools": "Brauzer, Matn muharriri",
+      "video_topic": "What is Cybersecurity Ethical Hacking for beginners"
+    },
+    {
+      "start_day": 2,
+      "end_day": 2,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari",
+      "theory": "Kompyuter ichki tuzilishi (CPU, RAM, SSD, OS). Sanoq sistemalari (1-qism): O'nlik (Decimal) va Ikkilik (Binary) sanoq sistemasi — kompyuter nega faqat 0 va 1 ni tushunadi?",
+      "practice": "Qog'oz va kompyuterda 0 dan 31 gacha bo'lgan sonlarni ikkilik (Binary) sanoq sistemasiga o'tkazish mashqlari.",
+      "tools": "Kalkulyator (Programmer rejimi)",
+      "video_topic": "Binary number system explained for beginners"
+    },
+    {
+      "start_day": 3,
+      "end_day": 3,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari",
+      "theory": "Sanoq sistemalari (2-qism): Katta sonlarni O'nlikdan Ikkilikka va Ikkilikdan O'nlikka tez o'tkazish. Bit, Bayt, KB, MB, GB tushunchalari.",
+      "practice": "IP manzil qismlarini (masalan 192, 168, 1, 1) ikkilik sanoq sistemasiga o'girish amaliyoti.",
+      "tools": "Kalkulyator",
+      "video_topic": "How to convert Decimal to Binary and Binary to Decimal"
+    },
+    {
+      "start_day": 4,
+      "end_day": 4,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari",
+      "theory": "Sanoq sistemalari (3-qism): Sakkizlik (Octal — Linux fayl ruxsatlarida) va O'n oltilik (Hexadecimal: 0-9, A-F — xotira va tarmoq paketlarida) sanoq sistemalari.",
+      "practice": "Hex va Octal jadvalini tuzish, rang kodlari (#FF5733) va Linux `chmod 755` ma'nosini sanoq sistemasi orqali tushunish.",
+      "tools": "Kalkulyator, Brauzer",
+      "video_topic": "Hexadecimal and Octal number systems explained"
+    },
+    {
+      "start_day": 5,
+      "end_day": 5,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari",
+      "theory": "Matnlar qanday saqlanadi: ASCII va UTF-8 jadvali, Base64 kodlash (shifrlash emas!). Mantiqiy amallar: AND, OR, NOT va XOR (shifrlashning asosi).",
+      "practice": "O'z ismingizni ASCII va Hex formatga o'tkazish, Base64 bilan matnni kodlash/dekodlash va XOR jadvali bilan mashq qilish.",
+      "tools": "CyberChef (brauzerda)",
+      "video_topic": "ASCII Base64 and XOR logic gate explained"
+    },
+    {
+      "start_day": 6,
+      "end_day": 6,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari",
+      "theory": "Asosiy ishchi dasturlar: VS Code, Python 3, Git va Windows Terminal / PowerShell haqida tushuncha. Buyruqlar qatori (CLI) nima uchun sichqonchadan kuchli?",
+      "practice": "Kompyuterga VS Code, Python 3 va Git'ni o'rnatish, versiyalarini terminalda tekshirish (`python --version`, `git --version`).",
+      "tools": "VS Code, Python 3, Git, Terminal",
+      "video_topic": "VS Code Python Git setup Windows beginners"
+    },
+    {
+      "start_day": 7,
+      "end_day": 7,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "1-hafta: Kiberxavfsizlikka Kirish va Sanoq Sistemalari",
+      "theory": "Virtualizatsiya nima? Nima uchun xakerlar va mutaxassislar asosiy kompyuterda emas, Virtual Mashinada (VM) ishlaydi? Kali Linux bilan tanishuv.",
+      "practice": "VirtualBox (yoki VMware) o'rnatish, Kali Linux rasmiy VM faylini yuklab olib ishga tushirish va birinchi Snapshot (zaxira nusxa) olish.",
+      "tools": "VirtualBox, Kali Linux",
+      "video_topic": "Install Kali Linux on VirtualBox step by step"
+    },
+    {
+      "start_day": 8,
+      "end_day": 8,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "2-hafta: Muhit, Platformalar va Asboblar",
+      "theory": "Git va GitHub asoslari: Kod va loyihalarni saqlash, versiyalash, Portfolio yaratishning ahamiyati.",
+      "practice": "GitHub'da akkaunt ochish/sozlash, `git status`, `git add`, `git commit`, `git push` buyruqlarini amalda sinash.",
+      "tools": "Git, GitHub, VS Code",
+      "video_topic": "Git and GitHub for beginners crash course"
+    },
+    {
+      "start_day": 9,
+      "end_day": 9,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "2-hafta: Muhit, Platformalar va Asboblar",
+      "theory": "Xavfsiz amaliyot platformalari: TryHackMe, OverTheWire, PicoCTF va PortSwigger Academy — bular nima va qanday foydalaniladi?",
+      "practice": "TryHackMe va PicoCTF platformalarida ro'yxatdan o'tish, TryHackMe'da 'Pre Security' birinchi kirish xonasini ochish.",
+      "tools": "Brauzer, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe beginners guide tutorial"
+    },
+    {
+      "start_day": 10,
+      "end_day": 10,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "2-hafta: Muhit, Platformalar va Asboblar",
+      "theory": "Brauzer Dasturchi Vositalari (DevTools — F12): Elements, Console, Network va Application (Cookies) bo'limlari.",
+      "practice": "Mahalliy test sahifada F12 orqali HTML matnni vaqtincha o'zgartirish, Network bo'limida so'rovlarni kuzatish.",
+      "tools": "Chrome / Firefox DevTools",
+      "video_topic": "Chrome DevTools tutorial for beginners"
+    },
+    {
+      "start_day": 11,
+      "end_day": 11,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "2-hafta: Muhit, Platformalar va Asboblar",
+      "theory": "CyberChef bilan ishlash: 'Kiber oshpaz' vositasi yordamida Binary, Hex, Base64, URL encoding va Caesar shifrlarini tahlil qilish.",
+      "practice": "CyberChef'da 5 ta yashirin xabarni (Binary -> ASCII -> Base64 -> Matn) ketma-ket ochish mashqi.",
+      "tools": "CyberChef",
+      "video_topic": "CyberChef tutorial for beginners CTF"
+    },
+    {
+      "start_day": 12,
+      "end_day": 12,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "2-hafta: Muhit, Platformalar va Asboblar",
+      "theory": "Kiberxavfsizlikning 3 ta asosiy ustuni (CIA Triad): Confidentiality (Maxfiylik), Integrity (Yaxlitlik), Availability (Mavjudlik).",
+      "practice": "Kundalik hayotdagi 5 ta tizimni (maktab kundaligi, bank ilovasi, Telegram) CIA Triad bo'yicha tahlil qilish.",
+      "tools": "Matn muharriri",
+      "video_topic": "CIA Triad explained with examples"
+    },
+    {
+      "start_day": 13,
+      "end_day": 13,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "2-hafta: Muhit, Platformalar va Asboblar",
+      "theory": "Asosiy xavfsizlik dasturlari sharhi: Nmap (tarmoq xaritasi), Wireshark (trafik mikroskopi), Burp Suite (web tekshiruvchi) nima vazifa bajaradi?",
+      "practice": "Kali Linux'da `nmap --version`, `wireshark --version` mavjudligini tekshirish va interfeyslarini ochib ko'rish.",
+      "tools": "Kali Linux, Nmap, Wireshark, Burp Suite",
+      "video_topic": "Top cybersecurity tools explained for beginners"
+    },
+    {
+      "start_day": 14,
+      "end_day": 14,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "2-hafta: Muhit, Platformalar va Asboblar",
+      "theory": "Parol xavfsizligi va 2FA (Ikki bosqichli himoya): Brute-force hujumi nima va kuchli parol qanday tuziladi? Parol menejerlari (Bitwarden/KeePass).",
+      "practice": "O'zingiz uchun xavfsiz parol menejeri (KeePassXC yoki Bitwarden) bilan tanishish va test parollar yaratish.",
+      "tools": "KeePassXC / Bitwarden",
+      "video_topic": "How password managers work and 2FA"
+    },
+    {
+      "start_day": 15,
+      "end_day": 15,
+      "stage": "0-bosqich: Kirish, Sanoq Sistemalari va Dasturlar",
+      "week": "3-hafta: 0-bosqich Yakuni",
+      "theory": "0-bosqich yakuniy takrorlash: Sanoq sistemalari, ASCII/Base64/XOR, CIA Triad va kerakli dasturlar bo'yicha umumiy bilimlar.",
+      "practice": "10 ta savoldan iborat 0-bosqich sinov topshirig'ini bajarish va Kali Linux VM holatini tekshirish.",
+      "tools": "Kali Linux, CyberChef, VS Code",
+      "video_topic": "Cybersecurity fundamentals quiz review"
+    },
+    {
+      "start_day": 16,
+      "end_day": 16,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "3-hafta: Linux Asoslari",
+      "theory": "Linux operatsion tizimi nima? Nega serverlar va xavfsizlik mutaxassislari Linux ishlatadi? Terminal tuzilishi.",
+      "practice": "Kali Linux terminalida `whoami`, `pwd`, `ls`, `cd`, `uname -a` buyruqlarini mashq qilish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Linux basics for beginners Kali"
+    },
+    {
+      "start_day": 17,
+      "end_day": 17,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "3-hafta: Linux Asoslari",
+      "theory": "Linux fayl tizimi ierarxiyasi: `/`, `/home`, `/etc`, `/var`, `/tmp`, `/bin`, `/root` papkalari nimaga xizmat qiladi?",
+      "practice": "Terminalda papkalarni aylanib chiqish, `/etc/os-release` va `/etc/passwd` fayllarini `cat` bilan ko'rish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Linux file system hierarchy explained"
+    },
+    {
+      "start_day": 18,
+      "end_day": 18,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "3-hafta: Linux Asoslari",
+      "theory": "Fayl va papkalar bilan ishlash: `mkdir`, `touch`, `cp`, `mv`, `rm`, `nano`, `less`, `head`, `tail`.",
+      "practice": "Terminalda kichik loyiha papkasi yaratish, fayllar ko'chirish, tahrirlash va o'chirish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Linux basic file commands tutorial"
+    },
+    {
+      "start_day": 19,
+      "end_day": 19,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "3-hafta: Linux Asoslari",
+      "theory": "Qidiruv va filtrlash san'ati: `grep`, `find`, `wc`, `sort`, `uniq` hamda Pipe (`|`) va Redirect (`>`, `>>`) operatorlari.",
+      "practice": "Katta matnli log fayl ichidan `grep` yordamida kerakli IP yoki xatoliklarni topish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Linux grep find pipes tutorial"
+    },
+    {
+      "start_day": 20,
+      "end_day": 20,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "3-hafta: Linux Asoslari",
+      "theory": "Linux foydalanuvchilari va fayl ruxsatlari (Permissions): `rwx`, `chmod` (Octal 755/644 — 4-kundagi sanoq sistemasi!), `chown`, `sudo`.",
+      "practice": "Yangi fayl yaratib, unga faqat o'zingiz o'qiy oladigan (`chmod 600`) va ishga tushira oladigan (`chmod +x`) huquq berish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Linux file permissions chmod explained"
+    },
+    {
+      "start_day": 21,
+      "end_day": 21,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "3-hafta: Linux Asoslari",
+      "theory": "Jarayonlar va Tizim nazorati: `ps aux`, `top`/`htop`, `kill`, `systemctl` va paket menejeri (`apt update`, `apt install`).",
+      "practice": "Tizimda ishlayotgan jarayonlarni ko'rish va test jarayonini to'xtatish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Linux processes ps top kill apt"
+    },
+    {
+      "start_day": 22,
+      "end_day": 22,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "4-hafta: OverTheWire Bandit & Bash",
+      "theory": "SSH (Secure Shell) nima? Masofaviy kompyuterga xavfsiz ulanish va OverTheWire Bandit o'yini qoidalari.",
+      "practice": "OverTheWire Bandit 0 dan 5-darajagacha (Level 0–5) terminal orqali o'ynab yechish.",
+      "tools": "Kali Linux, SSH",
+      "video_topic": "OverTheWire Bandit walkthrough 0 to 5"
+    },
+    {
+      "start_day": 23,
+      "end_day": 23,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "4-hafta: OverTheWire Bandit & Bash",
+      "theory": "Yashirin fayllar, bo'shliqli nomlar va maxsus belgilar bilan ishlash (Linux terminal sirlari).",
+      "practice": "OverTheWire Bandit 6 dan 10-darajagacha (Level 6–10) yechish va eslatma yozish.",
+      "tools": "Kali Linux, SSH",
+      "video_topic": "OverTheWire Bandit level 6 to 10"
+    },
+    {
+      "start_day": 24,
+      "end_day": 24,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "4-hafta: OverTheWire Bandit & Bash",
+      "theory": "Siqilgan fayllar (`gzip`, `tar`, `bzip2`) va kodlangan matnlarni Linux terminalda ochish.",
+      "practice": "OverTheWire Bandit 11 dan 15-darajagacha yechish.",
+      "tools": "Kali Linux, SSH",
+      "video_topic": "OverTheWire Bandit level 11 to 15"
+    },
+    {
+      "start_day": 25,
+      "end_day": 25,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "4-hafta: OverTheWire Bandit & Bash",
+      "theory": "Bash Scripting asoslari (1-qism): `#!/bin/bash`, o'zgaruvchilar, foydalanuvchidan ma'lumot olish (`read`), `if/else`.",
+      "practice": "Tizim haqida ma'lumot yig'uvchi birinchi `sysinfo.sh` skriptini yozish.",
+      "tools": "Kali Linux, VS Code",
+      "video_topic": "Bash scripting tutorial for beginners"
+    },
+    {
+      "start_day": 26,
+      "end_day": 26,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "4-hafta: OverTheWire Bandit & Bash",
+      "theory": "Bash Scripting asoslari (2-qism): `for` va `while` sikllari, argumentlar (`$1`, `$2`).",
+      "practice": "Berilgan IP manzillar ro'yxatini avtomatik `ping` qilib tekshiruvchi Bash skript yozish.",
+      "tools": "Kali Linux, VS Code",
+      "video_topic": "Bash loops for while scripting"
+    },
+    {
+      "start_day": 27,
+      "end_day": 27,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "4-hafta: OverTheWire Bandit & Bash",
+      "theory": "Cron Jobs va tizimni avtomatlashtirish, muhit o'zgaruvchilari (`$PATH`, `env`).",
+      "practice": "Oddiy zaxira nusxa (backup) oluvchi Bash skript yozib tekshirish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Linux cron jobs and PATH explained"
+    },
+    {
+      "start_day": 28,
+      "end_day": 28,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "4-hafta: OverTheWire Bandit & Bash",
+      "theory": "1-bosqich Linux bo'limi takrorlash va Bandit 16–18 darajalari.",
+      "practice": "Bandit 16–18 darajalarini yechish va Linux buyruqlar shparqalkasini (cheat sheet) tuzish.",
+      "tools": "Kali Linux, SSH",
+      "video_topic": "Linux commands cheat sheet cybersecurity"
+    },
+    {
+      "start_day": 29,
+      "end_day": 29,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "5-hafta: Tarmoq Asoslari",
+      "theory": "Kompyuter tarmoqlari nima? LAN, WAN, Internet qanday ishlaydi? Router va Switch farqi.",
+      "practice": "Uy tarmog'ingiz sxemasini chizish va `ipconfig` / `ip a` orqali o'z lokal IP manzilingizni aniqlash.",
+      "tools": "Terminal / Kali",
+      "video_topic": "Computer networking basics for beginners"
+    },
+    {
+      "start_day": 30,
+      "end_day": 30,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "5-hafta: Tarmoq Asoslari",
+      "theory": "IP manzil (IPv4) tuzilishi: 4 ta oktet, Public vs Private IP (`192.168.x.x`, `10.x.x.x`, `127.0.0.1`).",
+      "practice": "IPv4 manzillarni ikkilik sanoq sistemasiga o'tkazish va Public/Private farqini ajratish.",
+      "tools": "Terminal, Kalkulyator",
+      "video_topic": "IPv4 addressing public vs private IP"
+    },
+    {
+      "start_day": 31,
+      "end_day": 31,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "5-hafta: Tarmoq Asoslari",
+      "theory": "Subnetting asoslari: Subnet Mask (`255.255.255.0` / `/24`) nima va tarmoqda nechta qurilma bo'lishini qanday aniqlaydi?",
+      "practice": "Ikkilik tizim va AND amali yordamida `/24` va `/16` tarmoqlarining tarmoq manzilini hisoblash.",
+      "tools": "Kalkulyator",
+      "video_topic": "Subnetting made easy for beginners"
+    },
+    {
+      "start_day": 32,
+      "end_day": 32,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "5-hafta: Tarmoq Asoslari",
+      "theory": "MAC manzil va ARP protokoli: Qurilmaning jismoniy manzili qanday topiladi?",
+      "practice": "Terminalda `arp -a` buyrug'ini ishga tushirib, lokal tarmoqdagi MAC-IP jadvalini ko'rish.",
+      "tools": "Terminal / Kali",
+      "video_topic": "MAC address and ARP protocol explained"
+    },
+    {
+      "start_day": 33,
+      "end_day": 33,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "5-hafta: Tarmoq Asoslari",
+      "theory": "OSI 7-qavatli modeli va TCP/IP modeli (sodda hayotiy pochta analogiyasi bilan).",
+      "practice": "Har bir OSI qavati uchun protokol va qurilma misollarini jadvalga joylash.",
+      "tools": "Matn muharriri",
+      "video_topic": "OSI model explained simply"
+    },
+    {
+      "start_day": 34,
+      "end_day": 34,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "5-hafta: Tarmoq Asoslari",
+      "theory": "TCP vs UDP protokollari: TCP 3-Way Handshake (SYN, SYN-ACK, ACK) nima uchun kerak?",
+      "practice": "TCP va UDP farqini (o'yinlar/video vs bank/saytlar) tahlil qilish va diagramma chizish.",
+      "tools": "Matn muharriri",
+      "video_topic": "TCP vs UDP and 3 way handshake"
+    },
+    {
+      "start_day": 35,
+      "end_day": 35,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "5-hafta: Tarmoq Asoslari",
+      "theory": "Portlar nima? Mashhur portlar: 21 (FTP), 22 (SSH), 25 (SMTP), 53 (DNS), 80 (HTTP), 443 (HTTPS), 3389 (RDP).",
+      "practice": "Kompyuterda `netstat -ano` yoki `ss -tulnp` orqali ochiq portlarni ko'rish.",
+      "tools": "Terminal / Kali",
+      "video_topic": "Common network ports explained"
+    },
+    {
+      "start_day": 36,
+      "end_day": 36,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "6-hafta: DNS, HTTP va Wireshark",
+      "theory": "DNS (Domain Name System): `google.com` qanday qilib IP manzilga aylanadi? DNS yozuvlari (A, AAAA, MX, TXT).",
+      "practice": "`nslookup` va `dig` buyruqlari yordamida domenlarning IP va DNS yozuvlarini tekshirish.",
+      "tools": "Terminal / Kali",
+      "video_topic": "How DNS works explained"
+    },
+    {
+      "start_day": 37,
+      "end_day": 37,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "6-hafta: DNS, HTTP va Wireshark",
+      "theory": "DHCP va NAT tushunchalari: Router qurilmalarga qanday qilib avtomatik IP tarqatadi?",
+      "practice": "Gateway manzilini aniqlash va `traceroute` / `tracert` yordamida paket yo'lini kuzatish.",
+      "tools": "Terminal / Kali",
+      "video_topic": "DHCP and NAT explained simply"
+    },
+    {
+      "start_day": 38,
+      "end_day": 38,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "6-hafta: DNS, HTTP va Wireshark",
+      "theory": "Wireshark bilan tanishuv: Tarmoq paketlarini ushlash (Packet Sniffing) va interfeys tuzilishi.",
+      "practice": "Wireshark'ni ochib, `ping` (ICMP) paketlarini ushlash va Echo Request / Reply ni ko'rish.",
+      "tools": "Wireshark",
+      "video_topic": "Wireshark tutorial for beginners"
+    },
+    {
+      "start_day": 39,
+      "end_day": 39,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "6-hafta: DNS, HTTP va Wireshark",
+      "theory": "Wireshark filtrlari: `ip.addr`, `tcp.port`, `dns`, `http` yordamida kerakli trafikni ajratib olish.",
+      "practice": "Wireshark'da DNS so'rovlarini ushlab, qaysi domen so'ralganini aniqlash.",
+      "tools": "Wireshark",
+      "video_topic": "Wireshark display filters tutorial"
+    },
+    {
+      "start_day": 40,
+      "end_day": 40,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "6-hafta: DNS, HTTP va Wireshark",
+      "theory": "HTTP vs HTTPS: Nega shifrlanmagan HTTP xavfli? Wireshark'da ochiq matnni ko'rish.",
+      "practice": "Test HTTP saytga (masalan `http://testphp.vulnweb.com` yoki lokal server) kirib Wireshark'da paketni tahlil qilish.",
+      "tools": "Wireshark, Brauzer",
+      "video_topic": "HTTP vs HTTPS Wireshark analysis"
+    },
+    {
+      "start_day": 41,
+      "end_day": 41,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "6-hafta: DNS, HTTP va Wireshark",
+      "theory": "ICMP, Ping va Traceroute xavfsizlikda qanday ishlatiladi? Firewall ICMP ni to'sganda nima bo'ladi?",
+      "practice": "`ping`, `tracert`/`traceroute` va `curl -I` buyruqlarini solishtirish.",
+      "tools": "Terminal / Kali",
+      "video_topic": "ICMP ping and traceroute explained"
+    },
+    {
+      "start_day": 42,
+      "end_day": 42,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "6-hafta: DNS, HTTP va Wireshark",
+      "theory": "Nmap bilan birinchi tanishuv: Faqat o'z lokal tarmog'imiz yoki `scanme.nmap.org` (ruxsat etilgan test server) ni skanerlash.",
+      "practice": "O'z VM yoki `scanme.nmap.org` da oddiy `nmap` tekshiruvini o'tkazish va port holatlarini (open/closed/filtered) tushunish.",
+      "tools": "Kali Linux, Nmap",
+      "video_topic": "Nmap tutorial for beginners"
+    },
+    {
+      "start_day": 43,
+      "end_day": 43,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "7-hafta: 1-bosqich Amaliyot",
+      "theory": "TryHackMe 'Network Fundamentals' xonalarini mustahkamlash.",
+      "practice": "TryHackMe'da tarmoq asoslariga oid topshiriqlarni bajarish.",
+      "tools": "Brauzer, TryHackMe",
+      "video_topic": "TryHackMe network fundamentals"
+    },
+    {
+      "start_day": 44,
+      "end_day": 44,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "7-hafta: 1-bosqich Amaliyot",
+      "theory": "PCAP fayllarni tahlil qilish: Tayyor tarmoq yozuvidan (.pcap) yashirin ma'lumot topish (Forensics kirish).",
+      "practice": "Wireshark yordamida namunaviy CTF .pcap faylini tahlil qilish.",
+      "tools": "Wireshark",
+      "video_topic": "Wireshark CTF pcap analysis beginners"
+    },
+    {
+      "start_day": 45,
+      "end_day": 45,
+      "stage": "1-bosqich: Linux, Terminal va Tarmoq Poydevori",
+      "week": "7-hafta: 1-bosqich Amaliyot",
+      "theory": "1-bosqich yakuniy takrorlash va sinov (Linux + Tarmoq + Wireshark).",
+      "practice": "1-bosqich yakuniy nazorat savollarini yechish va natijalarni saqlash.",
+      "tools": "Kali Linux, Wireshark",
+      "video_topic": "Linux and Networking review quiz"
+    },
+    {
+      "start_day": 46,
+      "end_day": 46,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "7-hafta: Python Poydevori",
+      "theory": "Nega Kiberxavfsizlikda Python eng kerakli til? O'zgaruvchilar va ma'lumot turlari (`int`, `float`, `str`, `bool`).",
+      "practice": "VS Code'da birinchi xavfsizlik skripti: foydalanuvchi nomi va IP manzilni saqlab chiqaruvchi dastur.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python for cybersecurity beginners"
+    },
+    {
+      "start_day": 47,
+      "end_day": 47,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "7-hafta: Python Poydevori",
+      "theory": "Matnlar (Strings) bilan ishlash, f-string, slicing, `split()`, `strip()`, `encode()` — log tahlili uchun asos.",
+      "practice": "Soxta log satridan IP manzil va vaqtni ajratib oluvchi Python skripti yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python strings manipulation tutorial"
+    },
+    {
+      "start_day": 48,
+      "end_day": 48,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "7-hafta: Python Poydevori",
+      "theory": "Shart operatorlari (`if`, `elif`, `else`) va mantiqiy amallar (`and`, `or`, `not`).",
+      "practice": "Port raqamiga qarab xizmat nomini (22->SSH, 80->HTTP, 443->HTTPS) chiqaruvchi dastur yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python if else conditions tutorial"
+    },
+    {
+      "start_day": 49,
+      "end_day": 49,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "7-hafta: Python Poydevori",
+      "theory": "Sikllar (`for`, `while`), `range()`, `break`, `continue`.",
+      "practice": "1 dan 1024 gacha bo'lgan portlarni aylanib chiqib, juft/maxsus portlarni filtrlaydigan skript.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python for and while loops"
+    },
+    {
+      "start_day": 50,
+      "end_day": 50,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "8-hafta: Python Ma'lumot Tuzilmalari",
+      "theory": "Ro'yxatlar (List) va Tuples: IP manzillar va zaifliklar ro'yxatini saqlash va boshqarish.",
+      "practice": "Qora ro'yxatdagi (Blacklist) IP larni tekshiruvchi mini-filtr dasturi.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python lists and tuples tutorial"
+    },
+    {
+      "start_day": 51,
+      "end_day": 51,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "8-hafta: Python Ma'lumot Tuzilmalari",
+      "theory": "Lug'atlar (Dictionary) va To'plamlar (Set): Port -> Xizmat jadvali va takrorlanmas IP larni topish.",
+      "practice": "Log fayldagi takroriy IP larni `set` yordamida tozalash va har bir IP nechta kirganini `dict` da sanash.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python dictionaries and sets"
+    },
+    {
+      "start_day": 52,
+      "end_day": 52,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "8-hafta: Python Ma'lumot Tuzilmalari",
+      "theory": "Funksiyalar (`def`), parametrlar, `return` va kodni modullarga bo'lish.",
+      "practice": "Sanoq sistemalari konverterini (Decimal <-> Binary <-> Hex) funksiyalar ko'rinishida yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python functions tutorial"
+    },
+    {
+      "start_day": 53,
+      "end_day": 53,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "8-hafta: Python Ma'lumot Tuzilmalari",
+      "theory": "Fayllar bilan ishlash (`open`, `with`, o'qish va yozish) hamda Xatolarni ushlash (`try/except`).",
+      "practice": "Katta `.txt` fayldan parol yoki IP ro'yxatini xatosiz o'qib hisobot yozuvchi dastur.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python file handling try except"
+    },
+    {
+      "start_day": 54,
+      "end_day": 54,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "8-hafta: Python Ma'lumot Tuzilmalari",
+      "theory": "Amaliyot: Parol kuchini tekshiruvchi (Password Strength Checker) dastur yozish.",
+      "practice": "Uzunlik, katta/kichik harf, raqam va maxsus belgilarni tekshirib ball beruvchi skript yaratish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python password strength checker project"
+    },
+    {
+      "start_day": 55,
+      "end_day": 55,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "8-hafta: Python Ma'lumot Tuzilmalari",
+      "theory": "Amaliyot: Tasodifiy kuchli parol generatori (`secrets` moduli — nima uchun `random` xavfsiz emas?).",
+      "practice": "Kriptografik xavfsiz parol generatorini yaratish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python secrets module password generator"
+    },
+    {
+      "start_day": 56,
+      "end_day": 56,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "9-hafta: Shifrlash va Hash Python'da",
+      "theory": "Caesar shifri nazariyasi va Python'da `ord()`, `chr()` funksiyalari.",
+      "practice": "Matnni Caesar usulida shifrlovchi va deshifrlovchi (brute-force bilan ochuvchi!) skript yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Caesar cipher in Python tutorial"
+    },
+    {
+      "start_day": 57,
+      "end_day": 57,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "9-hafta: Shifrlash va Hash Python'da",
+      "theory": "XOR shifrlash (`^` operatori) — zamonaviy shifrlashning poydevori.",
+      "practice": "Matnni kalit so'z bilan XOR qilib shifrlash va yana shu kalit bilan asl holiga qaytarish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "XOR encryption in Python"
+    },
+    {
+      "start_day": 58,
+      "end_day": 58,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "9-hafta: Shifrlash va Hash Python'da",
+      "theory": "`base64` moduli: Ma'lumotlarni Base64 ga kodlash va dekodlash.",
+      "practice": "CTF masalalarida uchraydigan ko'p qatlamli Base64 matnni avtomatik ochuvchi skript yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python base64 encode decode"
+    },
+    {
+      "start_day": 59,
+      "end_day": 59,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "9-hafta: Shifrlash va Hash Python'da",
+      "theory": "`hashlib` moduli: MD5, SHA-1, SHA-256 hash funksiyalari va fayl yaxlitligini tekshirish.",
+      "practice": "Faylning SHA-256 hashini hisoblab, o'zgargan-o'zgarmaganini aniqlovchi dastur yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python hashlib SHA256 tutorial"
+    },
+    {
+      "start_day": 60,
+      "end_day": 60,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "9-hafta: Shifrlash va Hash Python'da",
+      "theory": "Amaliyot: O'zimiz yaratgan test hashlar uchun Oddiy Dictionary Attack (Wordlist tekshirgich) tushunchasi.",
+      "practice": "Faqat o'zimiz yaratgan 5 ta test SHA-256 hashni kichik wordlist fayldan topuvchi o'quv skripti.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "How dictionary attack works Python"
+    },
+    {
+      "start_day": 61,
+      "end_day": 61,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "10-hafta: Tarmoq Dasturlash (Socket)",
+      "theory": "Python `socket` kutubxonasi: TCP ulanish qanday yaratiladi? Server va Klient tushunchasi.",
+      "practice": "O'z kompyuteringizda (`127.0.0.1`) oddiy Echo Server va Klient yozib xabar almashish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python socket programming tutorial"
+    },
+    {
+      "start_day": 62,
+      "end_day": 62,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "10-hafta: Tarmoq Dasturlash (Socket)",
+      "theory": "Oddiy Port Scanner yozish (1-qism): `socket.connect_ex()` yordamida ochiq portlarni aniqlash.",
+      "practice": "Faqat `127.0.0.1` (localhost) da ochiq portlarni tekshiruvchi skript yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python port scanner socket tutorial"
+    },
+    {
+      "start_day": 63,
+      "end_day": 63,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "10-hafta: Tarmoq Dasturlash (Socket)",
+      "theory": "Port Scanner'ni tezlashtirish: `threading` (ko'p oqimlilik) va `Banner Grabbing` (xizmat versiyasini olish).",
+      "practice": "Ko'p oqimli tezkor localhost port skanerini yaratish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python multithreaded port scanner"
+    },
+    {
+      "start_day": 64,
+      "end_day": 64,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "10-hafta: Tarmoq Dasturlash (Socket)",
+      "theory": "`argparse` moduli: Skriptlarni haqiqiy CLI vositaga (`python scanner.py -t 127.0.0.1`) aylantirish.",
+      "practice": "Port skanerga `-t` (target) va `-p` (ports) flaglarini qo'shish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python argparse CLI tutorial"
+    },
+    {
+      "start_day": 65,
+      "end_day": 65,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "10-hafta: Tarmoq Dasturlash (Socket)",
+      "theory": "Subprocess moduli: Python orqali OS buyruqlarini (`ping`, `nmap`) ishga tushirish va natijani tahlil qilish.",
+      "practice": "Tarmoqdagi faol qurilmalarni `ping` orqali tekshiruvchi Python vositasi.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python subprocess module tutorial"
+    },
+    {
+      "start_day": 66,
+      "end_day": 66,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "11-hafta: Web So'rovlar va Avtomatizatsiya",
+      "theory": "Python `requests` kutubxonasi: GET, POST so'rovlar, Status kodlar (200, 301, 403, 404, 500).",
+      "practice": "Test saytdan HTTP sarlavhalarni (Headers) olib, xavfsizlik sarlavhalari bor-yo'qligini tekshirish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python requests library tutorial"
+    },
+    {
+      "start_day": 67,
+      "end_day": 67,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "11-hafta: Web So'rovlar va Avtomatizatsiya",
+      "theory": "JSON va API bilan ishlash: Xavfsizlik API laridan (masalan, HaveIBeenPwned / VirusTotal API tushunchasi) foydalanish.",
+      "practice": "Ochiq test API ga so'rov yuborib, JSON natijani chiroyli jadvalda chiqarish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python JSON and REST APIs"
+    },
+    {
+      "start_day": 68,
+      "end_day": 68,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "11-hafta: Web So'rovlar va Avtomatizatsiya",
+      "theory": "BeautifulSoup bilan HTML tahlil qilish (Web Scraping asoslari — OSINT uchun).",
+      "practice": "Lokal test sahifadan barcha havolalar (`<a>`) va formalarni (`<form>`) ajratib olish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python BeautifulSoup tutorial"
+    },
+    {
+      "start_day": 69,
+      "end_day": 69,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "11-hafta: Web So'rovlar va Avtomatizatsiya",
+      "theory": "Directory / Path tekshirgich mantiqi (Dirb/Gobuster qanday ishlaydi?)",
+      "practice": "Faqat o'z lokal test serveringizda yashirin papkalarni (`admin`, `backup`) tekshiruvchi mini-skript.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "How directory busting works Python"
+    },
+    {
+      "start_day": 70,
+      "end_day": 70,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "11-hafta: Web So'rovlar va Avtomatizatsiya",
+      "theory": "Regex (Regular Expressions — `re` moduli): Katta matnlardan email, IP, telefon va tokenlarni topish.",
+      "practice": "Log fayl va matnlardan barcha IPv4 va email manzillarni Regex bilan ajratib olish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python regex tutorial for beginners"
+    },
+    {
+      "start_day": 71,
+      "end_day": 71,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "12-hafta: Python Xavfsizlik Loyihalari",
+      "theory": "Fayl Yaxlitligi Monitori (FIM — File Integrity Monitor) g'oyasi: Fayllar o'zgarganini qanday bilamiz?",
+      "practice": "Muhim papkadagi fayllar hashini bazaga yozib, o'zgarish bo'lsa ogohlantiruvchi skript (1-qism).",
+      "tools": "VS Code, Python 3",
+      "video_topic": "File integrity monitor Python project"
+    },
+    {
+      "start_day": 72,
+      "end_day": 72,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "12-hafta: Python Xavfsizlik Loyihalari",
+      "theory": "Fayl Yaxlitligi Monitori (2-qism): Real vaqtda kuzatish va log yozish.",
+      "practice": "FIM skriptini yakunlab, o'zgarishlarni `.log` faylga vaqt bilan yozadigan qilish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python logging module tutorial"
+    },
+    {
+      "start_day": 73,
+      "end_day": 73,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "12-hafta: Python Xavfsizlik Loyihalari",
+      "theory": "Log Analyzer (Brute-Force aniqlovchi): Ko'p marta xato parol terilgan IP larni topish.",
+      "practice": "Namunaviy `auth.log` faylidan 5 martadan ko'p xato urinish qilgan IP larni aniqlovchi skript.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python log parser cybersecurity"
+    },
+    {
+      "start_day": 74,
+      "end_day": 74,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "12-hafta: Python Xavfsizlik Loyihalari",
+      "theory": "Scapy bilan tanishuv: Python'da tarmoq paketlarini o'qish va tahlil qilish.",
+      "practice": "Wireshark'da olingan `.pcap` faylni Python (`scapy`) orqali o'qib statistikasini chiqarish.",
+      "tools": "Kali Linux, Python, Scapy",
+      "video_topic": "Python Scapy tutorial packet analysis"
+    },
+    {
+      "start_day": 75,
+      "end_day": 75,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "12-hafta: Python Xavfsizlik Loyihalari",
+      "theory": "MAC Changer tushunchasi va Linux'da tarmoq interfeyslari.",
+      "practice": "Kali VM ichida `ip link` va Python yordamida tarmoq interfeysi holatini ko'rish.",
+      "tools": "Kali Linux, Python 3",
+      "video_topic": "How MAC address works Linux"
+    },
+    {
+      "start_day": 76,
+      "end_day": 76,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "OOP (Object-Oriented Programming) asoslari: Class va Object tushunchasi.",
+      "practice": "Xavfsizlik hisoboti (Vulnerability Report) obyektini yaratuvchi Python klassi yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python OOP classes objects beginners"
+    },
+    {
+      "start_day": 77,
+      "end_day": 77,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "Kod sifati va xavfsiz kod yozish (Secure Coding): `eval()`, `exec()`, SQL string birlashtirish nima uchun xavfli?",
+      "practice": "Xavfli kod namunalarini xavfsiz variantga o'tkazish mashqi.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python secure coding best practices"
+    },
+    {
+      "start_day": 78,
+      "end_day": 78,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "SQLite bilan ishlash (`sqlite3`): Ma'lumotlar bazasini yaratish va Parameterized Queries (SQL Injection'dan himoya!).",
+      "practice": "Xavfsiz login tizimi prototipini `sqlite3` va `hashlib` bilan yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python sqlite3 parameterized query"
+    },
+    {
+      "start_day": 79,
+      "end_day": 79,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "Flask bilan oddiy lokal web-server yaratish (Web xavfsizligini tushunish uchun poydevor!).",
+      "practice": "3-bosqichga tayyorgarlik: Flask'da oddiy sahifa va formani ishga tushirish.",
+      "tools": "VS Code, Python, Flask",
+      "video_topic": "Python Flask crash course beginners"
+    },
+    {
+      "start_day": 80,
+      "end_day": 80,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "CTF masalalarini Python bilan yechish (pwntools/socket/crypto kirish).",
+      "practice": "PicoCTF dagi oddiy kodlash va shifrlash masalalarini Python skript bilan yechish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "PicoCTF Python scripting walkthrough"
+    },
+    {
+      "start_day": 81,
+      "end_day": 81,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "2-bosqich Loyiha kuni (1-qism): Barcha yozilgan skriptlarni tartibga solish va README yozish.",
+      "practice": "Port Scanner va FIM skriptlarini toza kod holatiga keltirish.",
+      "tools": "VS Code, Git",
+      "video_topic": "Writing good GitHub README"
+    },
+    {
+      "start_day": 82,
+      "end_day": 82,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "2-bosqich Loyiha kuni (2-qism): Python'da Universal Sanoq Sistemasi va Crypto Yordamchi (CLI).",
+      "practice": "Binary/Hex/Base64/XOR/Hash hammasini bitta CLI dasturga jamlash.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python CLI tool project"
+    },
+    {
+      "start_day": 83,
+      "end_day": 83,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "GitHub'ga Python xavfsizlik skriptlarini yuklash va xatolarni tekshirish.",
+      "practice": "Kodlarni GitHub'ga push qilish va testdan o'tkazish.",
+      "tools": "Git, VS Code",
+      "video_topic": "Git workflow best practices"
+    },
+    {
+      "start_day": 84,
+      "end_day": 84,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "2-bosqich umumiy takrorlash (Python + Kriptografiya + Socket + Requests).",
+      "practice": "Takrorlash testlari va zaif joylarni mustahkamlash.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python cybersecurity review"
+    },
+    {
+      "start_day": 85,
+      "end_day": 85,
+      "stage": "2-bosqich: Kiberxavfsizlik uchun Python Dasturlash",
+      "week": "13-hafta: Python OOP va Takrorlash",
+      "theory": "2-bosqich yakuniy imtihon va amaliy topshiriq.",
+      "practice": "Mustaqil kichik Python xavfsizlik skriptini vaqtga qarab yozish.",
+      "tools": "VS Code, Python 3",
+      "video_topic": "Python coding challenge"
+    },
+    {
+      "start_day": 86,
+      "end_day": 86,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "14-hafta: Web Security & OWASP",
+      "theory": "Web qanday ishlaydi? Frontend (HTML/CSS/JS) va Backend + Database aloqasi.",
+      "practice": "Oddiy HTML forma va JS hodisasini yaratib brauzerda tekshirish.",
+      "tools": "VS Code, Brauzer",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 87,
+      "end_day": 87,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "14-hafta: Web Security & OWASP",
+      "theory": "HTTP Request va Response tuzilishi: Metodlar (GET, POST, PUT, DELETE), Status kodlar.",
+      "practice": "DevTools Network va `curl -v` orqali HTTP so'rovni qatorma-qator o'qish.",
+      "tools": "Brauzer, Terminal",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 88,
+      "end_day": 88,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "14-hafta: Web Security & OWASP",
+      "theory": "Cookies, Sessions va LocalStorage: Sayt sizni qanday 'eslab qoladi'? Session Hijacking xavfi.",
+      "practice": "DevTools Application bo'limida Cookie parametrlarini (`HttpOnly`, `Secure`, `SameSite`) tekshirish.",
+      "tools": "Brauzer DevTools",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 89,
+      "end_day": 89,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "14-hafta: Web Security & OWASP",
+      "theory": "Docker asoslari va Lokal Xavfsiz Lablar: DVWA va OWASP Juice Shop'ni o'z kompyuterda ishga tushirish.",
+      "practice": "Docker'da OWASP Juice Shop'ni ko'tarib `http://localhost:3000` da ochish.",
+      "tools": "Docker, Kali/Windows",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 90,
+      "end_day": 90,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "14-hafta: Web Security & OWASP",
+      "theory": "Burp Suite Community Edition bilan tanishuv: Proxy sozlash va brauzer trafikini ushlash.",
+      "practice": "Burp Suite Proxy orqali lokal lab so'rovini ushlab to'xtatish (Intercept).",
+      "tools": "Burp Suite, Brauzer",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 91,
+      "end_day": 91,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "14-hafta: Web Security & OWASP",
+      "theory": "Burp Suite Repeater va Intruder: So'rovlarni o'zgartirib qayta yuborish.",
+      "practice": "Burp Repeater'da parametr qiymatini o'zgartirib server javobini solishtirish.",
+      "tools": "Burp Suite",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 92,
+      "end_day": 92,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "14-hafta: Web Security & OWASP",
+      "theory": "OWASP Top 10 nima? Eng xavfli 10 ta web zaiflik ro'yxati bilan tanishuv.",
+      "practice": "OWASP Top 10 ro'yxatini o'qib, har biriga 1 tadan oddiy misol yozish.",
+      "tools": "Brauzer",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 93,
+      "end_day": 93,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "15-hafta: Web Security & OWASP",
+      "theory": "SQL Injection (1-qism): SQL nima? Login formasi ortidagi SQL so'rovi qanday buziladi?",
+      "practice": "DVWA / PortSwigger Academy'da birinchi oddiy SQLi (`' OR 1=1--`) labini yechish.",
+      "tools": "Burp Suite, DVWA",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 94,
+      "end_day": 94,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "15-hafta: Web Security & OWASP",
+      "theory": "SQL Injection (2-qism): UNION-based SQLi — ma'lumotlar bazasi jadvallarini ko'rish.",
+      "practice": "PortSwigger Academy UNION SQLi labini yechish.",
+      "tools": "Burp Suite, PortSwigger",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 95,
+      "end_day": 95,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "15-hafta: Web Security & OWASP",
+      "theory": "SQL Injection (3-qism): Blind SQLi va `sqlmap` vositasi (faqat lokal labda!) hamda SQLi dan himoyalanish (Prepared Statements).",
+      "practice": "Lokal DVWA da SQLi himoyasini (Low vs High code) solishtirib o'rganish.",
+      "tools": "DVWA, sqlmap",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 96,
+      "end_day": 96,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "15-hafta: Web Security & OWASP",
+      "theory": "XSS — Cross-Site Scripting (1-qism): Reflected XSS nima va qanday ishlaydi?",
+      "practice": "Lokal labda oddiy `<script>alert(1)</script>` (Reflected XSS) mashqini bajarish.",
+      "tools": "Brauzer, DVWA",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 97,
+      "end_day": 97,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "15-hafta: Web Security & OWASP",
+      "theory": "XSS (2-qism): Stored XSS va DOM-based XSS — nima uchun bu juda xavfli?",
+      "practice": "PortSwigger / Juice Shop'da Stored XSS topshirig'ini yechish.",
+      "tools": "Brauzer, Burp Suite",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 98,
+      "end_day": 98,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "15-hafta: Web Security & OWASP",
+      "theory": "XSS dan himoyalanish: Input Sanitization, Output Encoding va CSP (Content Security Policy).",
+      "practice": "O'z Flask ilovangizda XSS zaifligini ko'rib, uni `escape` bilan yopish.",
+      "tools": "VS Code, Python",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 99,
+      "end_day": 99,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "15-hafta: Web Security & OWASP",
+      "theory": "CSRF (Cross-Site Request Forgery): Foydalanuvchi nomidan yashirin so'rov yuborish va CSRF Token himoyasi.",
+      "practice": "DVWA CSRF labini yechish va himoya mexanizmini tushunish.",
+      "tools": "DVWA, Burp Suite",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 100,
+      "end_day": 100,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "16-hafta: Web Security & OWASP",
+      "theory": "Broken Access Control va IDOR (Insecure Direct Object References): `/profile?id=101` ni `102` ga o'zgartirish.",
+      "practice": "PortSwigger Access Control lablaridan 2 tasini yechish.",
+      "tools": "Burp Suite, PortSwigger",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 101,
+      "end_day": 101,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "16-hafta: Web Security & OWASP",
+      "theory": "Authentication Zaifliklari: Brute-force, Username enumeration, Zaif parol tiklash.",
+      "practice": "Burp Intruder / Python skript bilan lokal labda login mexanizmini tekshirish.",
+      "tools": "Burp Suite, Python",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 102,
+      "end_day": 102,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "16-hafta: Web Security & OWASP",
+      "theory": "JWT (JSON Web Tokens) asoslari va zaifliklari (`alg: none`, zaif secret).",
+      "practice": "`jwt.io` va CyberChef'da JWT token tuzilishini (Header.Payload.Signature) tahlil qilish.",
+      "tools": "Brauzer, Burp Suite",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 103,
+      "end_day": 103,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "16-hafta: Web Security & OWASP",
+      "theory": "Command Injection (OS Buyruq inyeksiyasi): Web forma orqali server terminaliga chiqish xavfi.",
+      "practice": "DVWA Command Injection (Low/Medium) labini yechish va himoyasini ko'rish.",
+      "tools": "DVWA, Kali Linux",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 104,
+      "end_day": 104,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "16-hafta: Web Security & OWASP",
+      "theory": "File Inclusion (LFI / RFI) va Path Traversal (`../../etc/passwd`).",
+      "practice": "PortSwigger Path Traversal labini yechish.",
+      "tools": "Burp Suite, PortSwigger",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 105,
+      "end_day": 105,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "16-hafta: Web Security & OWASP",
+      "theory": "File Upload Zaifliklari: Rasm o'rniga skript yuklash xavfi va MIME/Extension tekshiruvi.",
+      "practice": "DVWA File Upload labini yechish.",
+      "tools": "DVWA, Burp Suite",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 106,
+      "end_day": 106,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "16-hafta: Web Security & OWASP",
+      "theory": "SSRF (Server-Side Request Forgery) va XXE tushunchalari (kirish darajasida).",
+      "practice": "PortSwigger SSRF kirish labini yechish.",
+      "tools": "PortSwigger, Burp Suite",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 107,
+      "end_day": 107,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "17-hafta: Web Security & OWASP",
+      "theory": "Security Misconfiguration va Xavfsizlik Sarlavhalari (HSTS, X-Frame-Options, X-Content-Type-Options).",
+      "practice": "Python'da saytning HTTP xavfsizlik sarlavhalarini tekshiruvchi kichik skript yozish.",
+      "tools": "VS Code, Python",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 108,
+      "end_day": 108,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "17-hafta: Web Security & OWASP",
+      "theory": "Information Disclosure (Ma'lumot sizib chiqishi): `.git` papkasi, `robots.txt`, xato xabarlari (Stack Trace).",
+      "practice": "OWASP Juice Shop'da yashirin fayl va ma'lumotlarni topish.",
+      "tools": "Brauzer, Juice Shop",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 109,
+      "end_day": 109,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "17-hafta: Web Security & OWASP",
+      "theory": "API Xavfsizligi asoslari: REST API, Rate Limiting yo'qligi, BOLA/IDOR.",
+      "practice": "Juice Shop API so'rovlarini Burp Suite'da tahlil qilish.",
+      "tools": "Burp Suite, Juice Shop",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 110,
+      "end_day": 110,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "17-hafta: Web Security & OWASP",
+      "theory": "Web Reconnaissance vositalari: `gobuster` / `ffuf` / `whatweb` (faqat lokal labda!).",
+      "practice": "Lokal labda `gobuster` bilan yashirin sahifalarni topish.",
+      "tools": "Kali Linux, Gobuster",
+      "video_topic": "OWASP Top 10 web security PortSwigger"
+    },
+    {
+      "start_day": 111,
+      "end_day": 111,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "17-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (1-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 112,
+      "end_day": 112,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "17-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (2-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 113,
+      "end_day": 113,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "17-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (3-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 114,
+      "end_day": 114,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "18-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (4-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 115,
+      "end_day": 115,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "18-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (5-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 116,
+      "end_day": 116,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "18-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (6-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 117,
+      "end_day": 117,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "18-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (7-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 118,
+      "end_day": 118,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "18-hafta: Web Amaliyot va Loyiha",
+      "theory": "OWASP Juice Shop & PortSwigger Amaliyot (8-kun): O'rganilgan web zaifliklarni (SQLi, XSS, IDOR, Auth) mustaqil topish.",
+      "practice": "Juice Shop va PortSwigger'da kamida 2 ta yangi challenge yechish va qisqa qayd (note) yozish.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 119,
+      "end_day": 119,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "18-hafta: Web Amaliyot va Loyiha",
+      "theory": "Web Zaiflik Tekshirgich Loyihasi (1-qism): Python'da HTTP Headers, SSL, `robots.txt` va oddiy XSS/SQLi belgilarini tekshiruvchi vosita.",
+      "practice": "Web Scanner loyihasini bosqichma-bosqich yozish va lokal labda sinash.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 120,
+      "end_day": 120,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "18-hafta: Web Amaliyot va Loyiha",
+      "theory": "Web Zaiflik Tekshirgich Loyihasi (2-qism): Python'da HTTP Headers, SSL, `robots.txt` va oddiy XSS/SQLi belgilarini tekshiruvchi vosita.",
+      "practice": "Web Scanner loyihasini bosqichma-bosqich yozish va lokal labda sinash.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 121,
+      "end_day": 121,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "19-hafta: Web Amaliyot va Loyiha",
+      "theory": "Web Zaiflik Tekshirgich Loyihasi (3-qism): Python'da HTTP Headers, SSL, `robots.txt` va oddiy XSS/SQLi belgilarini tekshiruvchi vosita.",
+      "practice": "Web Scanner loyihasini bosqichma-bosqich yozish va lokal labda sinash.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 122,
+      "end_day": 122,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "19-hafta: Web Amaliyot va Loyiha",
+      "theory": "Web Zaiflik Tekshirgich Loyihasi (4-qism): Python'da HTTP Headers, SSL, `robots.txt` va oddiy XSS/SQLi belgilarini tekshiruvchi vosita.",
+      "practice": "Web Scanner loyihasini bosqichma-bosqich yozish va lokal labda sinash.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 123,
+      "end_day": 123,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "19-hafta: Web Amaliyot va Loyiha",
+      "theory": "3-bosqich Yakuniy Takrorlash va Web CTF (1-kun).",
+      "practice": "Web bo'limi bo'yicha TryHackMe / PicoCTF Web topshiriqlarini yechish va hisobot tayyorlash.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 124,
+      "end_day": 124,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "19-hafta: Web Amaliyot va Loyiha",
+      "theory": "3-bosqich Yakuniy Takrorlash va Web CTF (2-kun).",
+      "practice": "Web bo'limi bo'yicha TryHackMe / PicoCTF Web topshiriqlarini yechish va hisobot tayyorlash.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 125,
+      "end_day": 125,
+      "stage": "3-bosqich: Web Xavfsizligi (OWASP Top 10)",
+      "week": "19-hafta: Web Amaliyot va Loyiha",
+      "theory": "3-bosqich Yakuniy Takrorlash va Web CTF (3-kun).",
+      "practice": "Web bo'limi bo'yicha TryHackMe / PicoCTF Web topshiriqlarini yechish va hisobot tayyorlash.",
+      "tools": "Burp Suite, Juice Shop, Python",
+      "video_topic": "OWASP Juice Shop walkthrough"
+    },
+    {
+      "start_day": 126,
+      "end_day": 126,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "20-hafta: Kripto va Himoya",
+      "theory": "Zamonaviy Kriptografiya (1-qism): Simmetrik shifrlash (AES) — bitta kalit bilan tezkor himoya.",
+      "practice": "Python `cryptography` kutubxonasi bilan matnni AES da shifrlash va ochish.",
+      "tools": "VS Code, Python",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 127,
+      "end_day": 127,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "20-hafta: Kripto va Himoya",
+      "theory": "Zamonaviy Kriptografiya (2-qism): Asimmetrik shifrlash (RSA) — Public Key va Private Key (pochta qutisi analogiyasi).",
+      "practice": "RSA kalit juftligini yaratib (`openssl` yoki Python), xabar shifrlash va raqamli imzo qo'yish.",
+      "tools": "Kali Linux, OpenSSL",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 128,
+      "end_day": 128,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "20-hafta: Kripto va Himoya",
+      "theory": "Hashing chuqurroq: Nima uchun parollar shifrlanmaydi, balki Hash + Salt qilinadi? Bcrypt va Argon2.",
+      "practice": "Python'da `bcrypt` yordamida xavfsiz parol saqlashni sinash.",
+      "tools": "VS Code, Python",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 129,
+      "end_day": 129,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "20-hafta: Kripto va Himoya",
+      "theory": "SSL/TLS va HTTPS: Sertifikatlar (CA) qanday ishlaydi va Man-in-the-Middle (MITM) hujumini qanday to'sadi?",
+      "practice": "`openssl s_client` yoki brauzerda sayt SSL sertifikatini tekshirish.",
+      "tools": "Terminal, Brauzer",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 130,
+      "end_day": 130,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "20-hafta: Kripto va Himoya",
+      "theory": "Kriptografiya CTF masalalari: Zaif RSA, takroriy XOR va Encoding zanjirlari.",
+      "practice": "PicoCTF Cryptography bo'limidan 3 ta masala yechish.",
+      "tools": "Python, CyberChef",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 131,
+      "end_day": 131,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "20-hafta: Kripto va Himoya",
+      "theory": "Windows Xavfsizligi (1-qism): Windows arxitekturasi, Registry, Services, UAC va Administrator huquqlari.",
+      "practice": "Windows Event Viewer va Task Manager / Resource Monitor'da jarayonlarni tahlil qilish.",
+      "tools": "Windows OS",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 132,
+      "end_day": 132,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "20-hafta: Kripto va Himoya",
+      "theory": "Windows Xavfsizligi (2-qism): PowerShell xavfsizlik vositasi sifatida, Execution Policy va Windows Defender.",
+      "practice": "PowerShell'da `Get-Process`, `Get-NetTCPConnection`, `Get-EventLog` buyruqlarini sinash.",
+      "tools": "PowerShell",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 133,
+      "end_day": 133,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "21-hafta: Kripto va Himoya",
+      "theory": "Active Directory (AD) tushunchasi: Korporativ tarmoqlarda foydalanuvchilar va kompyuterlar qanday boshqariladi?",
+      "practice": "Active Directory (Domain Controller, GPO, Kerberos) ishlash sxemasini o'rganish.",
+      "tools": "TryHackMe / Diagramma",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 134,
+      "end_day": 134,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "21-hafta: Kripto va Himoya",
+      "theory": "Linux Tizim Himoyasi (Hardening): SSH kalit bilan kirish, root loginni o'chirish, UFW Firewall sozlash.",
+      "practice": "Kali/Ubuntu VM da UFW firewall yoqish va faqat kerakli portlarni ochish.",
+      "tools": "Kali Linux, UFW",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 135,
+      "end_day": 135,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "21-hafta: Kripto va Himoya",
+      "theory": "Linux Log Tahlili: `/var/log/auth.log`, `/var/log/syslog`, `journalctl` — hujum izlarini topish.",
+      "practice": "Log fayldan shubhali kirish urinishlarini topish va tahlil qilish.",
+      "tools": "Kali Linux Terminal",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 136,
+      "end_day": 136,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "21-hafta: Kripto va Himoya",
+      "theory": "Firewall, IDS va IPS farqi: Tarmoq darvozaboni va signalizatsiyasi qanday ishlaydi?",
+      "practice": "Snort / Suricata qoidalari (rules) sintaksisi bilan tanishish.",
+      "tools": "Kali Linux",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 137,
+      "end_day": 137,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "21-hafta: Kripto va Himoya",
+      "theory": "Blue Team va SOC (Security Operations Center) ishi: Tier 1 analitik bir kunda nima qiladi?",
+      "practice": "TryHackMe 'SOC Level 1' kirish xonasini ko'rib chiqish.",
+      "tools": "TryHackMe",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 138,
+      "end_day": 138,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "21-hafta: Kripto va Himoya",
+      "theory": "SIEM tushunchasi (Splunk / Wazuh / ELK): Minglab loglarni bitta joyda tahlil qilish.",
+      "practice": "SIEM qidiruv so'rovlari mantiqini va alert turlarini o'rganish.",
+      "tools": "TryHackMe / Brauzer",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 139,
+      "end_day": 139,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "21-hafta: Kripto va Himoya",
+      "theory": "Phishing va Email Xavfsizligi: SPF, DKIM, DMARC va soxta xat sarlavhalarini (Email Headers) aniqlash.",
+      "practice": "Namunaviy phishing email namunasini tahlil qilib, 5 ta xavf belgisini topish.",
+      "tools": "Brauzer, CyberChef",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 140,
+      "end_day": 140,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "22-hafta: Kripto va Himoya",
+      "theory": "Malware (Zararli dasturlar) turlari: Virus, Worm, Trojan, Ransomware, Spyware, Rootkit.",
+      "practice": "Zararli dasturlardan himoyalanish qoidalari va xavfsiz tahlil (Sandbox) tushunchasi.",
+      "tools": "Matn muharriri",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 141,
+      "end_day": 141,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "22-hafta: Kripto va Himoya",
+      "theory": "Statik Malware Tahlili asoslari: `file`, `strings`, hash tekshirish va VirusTotal (hech qachon shubhali faylni ishga tushirmasdan!).",
+      "practice": "Oddiy xavfsiz test dasturida `strings` va hash tekshiruvini amalga oshirish.",
+      "tools": "Kali Linux, VirusTotal",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 142,
+      "end_day": 142,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "22-hafta: Kripto va Himoya",
+      "theory": "Raqamli Kriminalistika (Digital Forensics) asoslari: Meta-ma'lumotlar (`exiftool`), o'chirilgan fayllar, Steganografiya.",
+      "practice": "Rasm faylidan `exiftool` va `steghide`/`binwalk` bilan yashirin ma'lumot topish (CTF).",
+      "tools": "Kali Linux",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 143,
+      "end_day": 143,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "22-hafta: Kripto va Himoya",
+      "theory": "Incident Response (Hodisalarga javob berish): 6 bosqich (Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned).",
+      "practice": "Kichik o'quv ssenariysi (masalan, kompyuterga shubhali fayl tushsa nima qilish kerak?) bo'yicha reja tuzish.",
+      "tools": "Matn muharriri",
+      "video_topic": "Cybersecurity blue team SOC cryptography"
+    },
+    {
+      "start_day": 144,
+      "end_day": 144,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "22-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (1-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 145,
+      "end_day": 145,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "22-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (2-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 146,
+      "end_day": 146,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "22-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (3-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 147,
+      "end_day": 147,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "23-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (4-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 148,
+      "end_day": 148,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "23-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (5-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 149,
+      "end_day": 149,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "23-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (6-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 150,
+      "end_day": 150,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "23-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (7-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 151,
+      "end_day": 151,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "23-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (8-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 152,
+      "end_day": 152,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "23-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (9-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 153,
+      "end_day": 153,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "23-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (10-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 154,
+      "end_day": 154,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "24-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (11-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 155,
+      "end_day": 155,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "24-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team & Forensics Amaliyot (12-kun): Log tahlili, PCAP tekshiruvi, Steganografiya va Phishing aniqlash.",
+      "practice": "PicoCTF Forensics/Crypto yoki TryHackMe Blue Team xonalaridan topshiriq yechish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 156,
+      "end_day": 156,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "24-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team Loyiha (1-qism): Log va Fayl Xavfsizligi Kuzatuvchisi (SOC Mini-Tool) yaratish.",
+      "practice": "Python'da shubhali loglar va fayl o'zgarishlarini hisobotga chiqaruvchi dasturni yakunlash.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 157,
+      "end_day": 157,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "24-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team Loyiha (2-qism): Log va Fayl Xavfsizligi Kuzatuvchisi (SOC Mini-Tool) yaratish.",
+      "practice": "Python'da shubhali loglar va fayl o'zgarishlarini hisobotga chiqaruvchi dasturni yakunlash.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 158,
+      "end_day": 158,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "24-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team Loyiha (3-qism): Log va Fayl Xavfsizligi Kuzatuvchisi (SOC Mini-Tool) yaratish.",
+      "practice": "Python'da shubhali loglar va fayl o'zgarishlarini hisobotga chiqaruvchi dasturni yakunlash.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 159,
+      "end_day": 159,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "24-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team Loyiha (4-qism): Log va Fayl Xavfsizligi Kuzatuvchisi (SOC Mini-Tool) yaratish.",
+      "practice": "Python'da shubhali loglar va fayl o'zgarishlarini hisobotga chiqaruvchi dasturni yakunlash.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 160,
+      "end_day": 160,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "24-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team Loyiha (5-qism): Log va Fayl Xavfsizligi Kuzatuvchisi (SOC Mini-Tool) yaratish.",
+      "practice": "Python'da shubhali loglar va fayl o'zgarishlarini hisobotga chiqaruvchi dasturni yakunlash.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 161,
+      "end_day": 161,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "25-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team Loyiha (6-qism): Log va Fayl Xavfsizligi Kuzatuvchisi (SOC Mini-Tool) yaratish.",
+      "practice": "Python'da shubhali loglar va fayl o'zgarishlarini hisobotga chiqaruvchi dasturni yakunlash.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 162,
+      "end_day": 162,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "25-hafta: Blue Team Amaliyot",
+      "theory": "Blue Team Loyiha (7-qism): Log va Fayl Xavfsizligi Kuzatuvchisi (SOC Mini-Tool) yaratish.",
+      "practice": "Python'da shubhali loglar va fayl o'zgarishlarini hisobotga chiqaruvchi dasturni yakunlash.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 163,
+      "end_day": 163,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "25-hafta: Blue Team Amaliyot",
+      "theory": "4-bosqich Yakuniy Takrorlash va Himoya Imtihoni (1-kun).",
+      "practice": "Kriptografiya, Tizim xavfsizligi va Blue Team bo'yicha sinov topshirig'ini bajarish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 164,
+      "end_day": 164,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "25-hafta: Blue Team Amaliyot",
+      "theory": "4-bosqich Yakuniy Takrorlash va Himoya Imtihoni (2-kun).",
+      "practice": "Kriptografiya, Tizim xavfsizligi va Blue Team bo'yicha sinov topshirig'ini bajarish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 165,
+      "end_day": 165,
+      "stage": "4-bosqich: Kriptografiya, Tizim va Blue Team (Himoya)",
+      "week": "25-hafta: Blue Team Amaliyot",
+      "theory": "4-bosqich Yakuniy Takrorlash va Himoya Imtihoni (3-kun).",
+      "practice": "Kriptografiya, Tizim xavfsizligi va Blue Team bo'yicha sinov topshirig'ini bajarish.",
+      "tools": "Kali Linux, Python, Wireshark",
+      "video_topic": "Blue team forensics CTF walkthrough"
+    },
+    {
+      "start_day": 166,
+      "end_day": 166,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "26-hafta: Pentest Metodologiyasi",
+      "theory": "Penetration Testing (Pentest) bosqichlari: Recon, Scanning, Exploitation, Post-Exploitation, Reporting.",
+      "practice": "Pentest hisoboti (Report) tuzilishini o'rganish — professional xakerning eng muhim hujjati.",
+      "tools": "Matn muharriri",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 167,
+      "end_day": 167,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "26-hafta: Pentest Metodologiyasi",
+      "theory": "Passive Recon & OSINT: Google Dorking, Shodan, Whois, crt.sh (subdomenlar).",
+      "practice": "Ruxsat etilgan o'quv domenida (`scanme.nmap.org` yoki TryHackMe) OSINT ma'lumot yig'ish.",
+      "tools": "Brauzer, Terminal",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 168,
+      "end_day": 168,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "26-hafta: Pentest Metodologiyasi",
+      "theory": "Nmap Chuqur Skanerlash: `-sS`, `-sV`, `-sC`, `-O`, `-p-` va NSE (Nmap Scripting Engine).",
+      "practice": "Lokal Metasploitable / TryHackMe mashinasini to'liq skanerlash va ochiq xizmatlarni jadvalga yozish.",
+      "tools": "Kali Linux, Nmap",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 169,
+      "end_day": 169,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "26-hafta: Pentest Metodologiyasi",
+      "theory": "Enumeration san'ati: FTP (21), SMB (445), SSH (22) va HTTP xizmatlaridan ma'lumot yig'ish (`smbclient`, `enum4linux`).",
+      "practice": "TryHackMe 'Network Services' xonasini bajarish.",
+      "tools": "Kali Linux, TryHackMe",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 170,
+      "end_day": 170,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "26-hafta: Pentest Metodologiyasi",
+      "theory": "Zaifliklarni qidirish: CVE nima? Exploit-DB (`searchsploit`) dan qanday foydalaniladi?",
+      "practice": "Topilgan xizmat versiyasi bo'yicha `searchsploit` da CVE qidirish.",
+      "tools": "Kali Linux",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 171,
+      "end_day": 171,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "26-hafta: Pentest Metodologiyasi",
+      "theory": "Metasploit Framework asoslari: `msfconsole`, `search`, `use`, `set RHOSTS`, `exploit` (faqat labda!).",
+      "practice": "TryHackMe Metasploit kirish xonasini bajarish.",
+      "tools": "Kali Linux, Metasploit",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 172,
+      "end_day": 172,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "26-hafta: Pentest Metodologiyasi",
+      "theory": "Reverse Shell vs Bind Shell nima? `nc` (Netcat) bilan ishlash.",
+      "practice": "O'z Kali VM ichida `nc -lvnp` va test ulanishni sinab ko'rish.",
+      "tools": "Kali Linux, Netcat",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 173,
+      "end_day": 173,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "27-hafta: Pentest Metodologiyasi",
+      "theory": "Linux Privilege Escalation (Huquqlarni oshirish) asoslari: `sudo -l`, SUID fayllar, Cron jobs, GTFOBins.",
+      "practice": "TryHackMe Linux PrivEsc labida oddiy foydalanuvchidan root'ga chiqish mashqi.",
+      "tools": "Kali Linux, TryHackMe",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 174,
+      "end_day": 174,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "27-hafta: Pentest Metodologiyasi",
+      "theory": "Windows Privilege Escalation asoslari: Unquoted Service Paths, AlwaysInstallElevated, WinPEAS.",
+      "practice": "TryHackMe Windows PrivEsc kirish xonasini ko'rish.",
+      "tools": "TryHackMe",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 175,
+      "end_day": 175,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "27-hafta: Pentest Metodologiyasi",
+      "theory": "Writeup (Texnik hisobot) yozish madaniyati: Qanday qilib yechgan CTF xonangizni chiroyli maqola qilasiz?",
+      "practice": "Yechilgan 1 ta TryHackMe xonasi uchun to'liq o'zbekcha/inglizcha Markdown Writeup yozish.",
+      "tools": "VS Code, Markdown",
+      "video_topic": "Penetration testing methodology beginners"
+    },
+    {
+      "start_day": 176,
+      "end_day": 176,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "27-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (1-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 177,
+      "end_day": 177,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "27-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (2-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 178,
+      "end_day": 178,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "27-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (3-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 179,
+      "end_day": 179,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "27-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (4-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 180,
+      "end_day": 180,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "28-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (5-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 181,
+      "end_day": 181,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "28-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (6-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 182,
+      "end_day": 182,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "28-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (7-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 183,
+      "end_day": 183,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "28-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (8-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 184,
+      "end_day": 184,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "28-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (9-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 185,
+      "end_day": 185,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "28-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (10-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 186,
+      "end_day": 186,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "28-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (11-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 187,
+      "end_day": 187,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "29-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (12-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 188,
+      "end_day": 188,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "29-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (13-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 189,
+      "end_day": 189,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "29-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (14-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 190,
+      "end_day": 190,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "29-hafta: CTF Mashqlar",
+      "theory": "Real CTF & Lab Amaliyoti (15-kun): TryHackMe Easy/Medium xonalari va PicoCTF masalalari.",
+      "practice": "Mustaqil 1 ta CTF xona/masala yechish va `portfolio/writeups/` papkasiga hisobot qo'shish.",
+      "tools": "Kali Linux, TryHackMe, PicoCTF",
+      "video_topic": "TryHackMe easy room walkthrough"
+    },
+    {
+      "start_day": 191,
+      "end_day": 191,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "29-hafta: Portfolio & Bitiruv",
+      "theory": "1-Portfolio Loyiha (Reja): 'CyberGuard Recon' — Python'da ko'p oqimli Port Scanner + Banner Grabber + JSON/HTML hisobotchi.",
+      "practice": "Loyiha arxitekturasini tuzish va asosiy skaner modulini yozish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 192,
+      "end_day": 192,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "29-hafta: Portfolio & Bitiruv",
+      "theory": "1-Portfolio Loyiha: OSINT/DNS ma'lumotlari va Nmap-uslubidagi chiqish formatini qo'shish.",
+      "practice": "Localhost va `scanme.nmap.org` da test qilish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 193,
+      "end_day": 193,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "29-hafta: Portfolio & Bitiruv",
+      "theory": "1-Portfolio Loyiha: CLI interfeysi, rangli terminal chiqishi (`colorama`/`rich`) va xatolarni boshqarish.",
+      "practice": "Kodni yakunlash va unit testlar yozish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 194,
+      "end_day": 194,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "30-hafta: Portfolio & Bitiruv",
+      "theory": "1-Portfolio Loyiha: Professional `README.md`, skrinshotlar va GitHub'ga yuklash.",
+      "practice": "Loyihani `portfolio/1-cyberguard-recon/` ga joylash.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 195,
+      "end_day": 195,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "30-hafta: Portfolio & Bitiruv",
+      "theory": "2-Portfolio Loyiha (Reja): 'WebShield Audit' — Web Sayt Xavfsizlik Sarlavhalari, SSL, Cookies va Zaiflik Tekshirgich.",
+      "practice": "HTTP Headers va SSL tekshiruvchi modulni yozish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 196,
+      "end_day": 196,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "30-hafta: Portfolio & Bitiruv",
+      "theory": "2-Portfolio Loyiha: HTML form va havolalarni tahlil qilish, `robots.txt` va `.git` ochiqligini tekshirish.",
+      "practice": "Lokal Juice Shop / DVWA da sinab ko'rish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 197,
+      "end_day": 197,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "30-hafta: Portfolio & Bitiruv",
+      "theory": "2-Portfolio Loyiha: Ball berish tizimi (A+ dan F gacha xavfsizlik bahosi) va HTML hisobot chiqarish.",
+      "practice": "Hisobot generatorini yozish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 198,
+      "end_day": 198,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "30-hafta: Portfolio & Bitiruv",
+      "theory": "2-Portfolio Loyiha: Professional `README.md` va GitHub'ga joylash.",
+      "practice": "Loyihani `portfolio/2-webshield-audit/` ga joylash.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 199,
+      "end_day": 199,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "30-hafta: Portfolio & Bitiruv",
+      "theory": "3-Portfolio Loyiha (Reja): 'BlueWatch FIM & Log Analyzer' — Fayl yaxlitligi va Brute-Force aniqlovchi Blue Team vositasi.",
+      "practice": "Fayl hash bazasi va real-vaqt kuzatuv modulini yozish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 200,
+      "end_day": 200,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "30-hafta: Portfolio & Bitiruv",
+      "theory": "3-Portfolio Loyiha: Log tahlilchisi va Telegram/Console ogohlantirish funksiyasini ulash.",
+      "practice": "Test loglar bilan hujumni aniqlashni sinash.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 201,
+      "end_day": 201,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "31-hafta: Portfolio & Bitiruv",
+      "theory": "3-Portfolio Loyiha: Dashboard yoki JSON/CSV eksport va toza arxitektura.",
+      "practice": "Kodni yakunlash.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 202,
+      "end_day": 202,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "31-hafta: Portfolio & Bitiruv",
+      "theory": "3-Portfolio Loyiha: Professional `README.md` va GitHub'ga joylash.",
+      "practice": "Loyihani `portfolio/3-bluewatch-soc/` ga joylash.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 203,
+      "end_day": 203,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "31-hafta: Portfolio & Bitiruv",
+      "theory": "CTF Writeups To'plami: Eng yaxshi 5 ta yechilgan xona/masala hisobotini tahrirlash.",
+      "practice": "`portfolio/writeups/` papkasini tartibga keltirish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 204,
+      "end_day": 204,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "31-hafta: Portfolio & Bitiruv",
+      "theory": "GitHub Profil & Portfolio README: O'zingizning asosiy GitHub profil README va CyberDiscipline README'ni bezash.",
+      "practice": "Barcha loyihalar havolalarini va sertifikat/badge larni qo'shish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 205,
+      "end_day": 205,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "31-hafta: Portfolio & Bitiruv",
+      "theory": "Cloudflare Worker / Jonli Portfolio Dashboard tayyorgarligi (keyingi bosqich uchun tayyorlash).",
+      "practice": "`dashboard.html` va loyiha statistikasini tekshirish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 206,
+      "end_day": 206,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "31-hafta: Portfolio & Bitiruv",
+      "theory": "Yakuniy Kiberxavfsizlik Imtihoni (1-qism): Sanoq sistemalari, Tarmoq va Linux savollari.",
+      "practice": "20 ta kompleks nazariy va amaliy savollarga javob berish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 207,
+      "end_day": 207,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "31-hafta: Portfolio & Bitiruv",
+      "theory": "Yakuniy Kiberxavfsizlik Imtihoni (2-qism): Python, Web Security va Blue Team savollari.",
+      "practice": "Amaliy kod va zaiflik tahlili imtihonini topshirish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 208,
+      "end_day": 208,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "32-hafta: Portfolio & Bitiruv",
+      "theory": "Karyera va Keyingi Qadamlar: Junior SOC Analyst, Bug Bounty, Pentester yo'nalishlari va sertifikatlar (eJPT, Security+, OSCP).",
+      "practice": "Keyingi 6 oylik shaxsiy rivojlanish rejasini tuzish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 209,
+      "end_day": 209,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "32-hafta: Portfolio & Bitiruv",
+      "theory": "Barcha kodlar, README va GitHub repozitoriyning yakuniy auditi.",
+      "practice": "Barcha fayllar toza va xatosiz ekanini tekshirish.",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    },
+    {
+      "start_day": 210,
+      "end_day": 210,
+      "stage": "5-bosqich: Amaliy Pentest, CTF va Portfolio Loyihalar",
+      "week": "32-hafta: Portfolio & Bitiruv",
+      "theory": "🎓 BITIRUV KUNI! 210 kunlik 0 dan Pro darajagacha Kiberxavfsizlik marafoni yakuni!",
+      "practice": "Yakuniy natijani Telegramga va GitHub'ga yuklab, portfolioni e'lon qilish!",
+      "tools": "VS Code, Python, Kali Linux, Git",
+      "video_topic": "Cybersecurity portfolio projects GitHub"
+    }
+  ]
+}
