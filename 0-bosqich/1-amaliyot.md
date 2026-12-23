@@ -12,13 +12,23 @@ Loyihadagi barcha kerakli dasturlar ro'yxati bilan tanishish (VS Code, Python, V
 
 ---
 
-## 📝 Mening Qaydlarim va Natijalarim
-> Quyida bajargan buyruqlaringiz, topgan natijalaringiz yoki xulosalaringizni yozing:
+## 📝 Topshirish Uchun Savollar va Vazifalar
+> Quyidagi barcha vazifalarni to'ldiring, saqlang (`Ctrl+S`) va `topshirish.bat` ni ishga tushiring:
 
-- [ ] Nazariyani o'qib chiqdim
-- [ ] Amaliyotni xavfsiz muhitda bajardim
+### 1-topshiriq: Oq, qora va kulrang qalpoqli xakerlarning asosiy farqini o'z so'zlaringiz bilan tushuntirib bering.
+Javobingizni shu yerga yozing:
+- ...
 
-```text
-# Shu yerga terminal buyruqlari yoki javoblaringizni yozing:
+### 2-topshiriq: Axborot xavfsizligining 'CIA' triadasi (Konfidensiallik, Yaxlitlik, Mavjudlik) nima ekanligini misol bilan yozing.
+Javobingizni shu yerga yozing:
+- ...
 
-```
+### 3-topshiriq: Nima uchun xavfsizlikni tekshirishdan oldin yozma ruxsatnoma olish shart?
+Javobingizni shu yerga yozing:
+- ...
+
+---
+
+- [ ] Nazariyani (`1-darslik.html`) o'qib chiqdim
+- [ ] Kerakli dasturlar haqida tushunchaga ega bo'ldim
+- [ ] Yuqoridagi savollarga o'z so'zim bilan javob yozdim
